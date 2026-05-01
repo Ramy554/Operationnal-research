@@ -1,0 +1,9 @@
+Session d'analyse - Instance A-n32-k5
+Date/Heure: 15/11/2025 01:46:44
+Dossier: results\A-n32-k5_20251115_014637
+
+Fichiers générés:
+- convergence_curves_A-n32-k5.png
+- performance_boxplots_A-n32-k5.png
+- scientific_report_A-n32-k5.md
+- session_summary_A-n32-k5.txt

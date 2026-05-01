@@ -1,0 +1,9 @@
+Session d'analyse - Instance C1_2_1
+Date/Heure: 15/11/2025 18:03:22
+Dossier: results\C1_2_1_20251115_180309
+
+Fichiers générés:
+- convergence_curves_C1_2_1.png
+- performance_boxplots_C1_2_1.png
+- scientific_report_C1_2_1.md
+- session_summary_C1_2_1.txt

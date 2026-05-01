@@ -1,0 +1,9 @@
+Session d'analyse - Instance E-n76-k8
+Date/Heure: 15/11/2025 16:55:07
+Dossier: results\E-n76-k8_20251115_165431
+
+Fichiers générés:
+- convergence_curves_E-n76-k8.png
+- performance_boxplots_E-n76-k8.png
+- scientific_report_E-n76-k8.md
+- session_summary_E-n76-k8.txt
